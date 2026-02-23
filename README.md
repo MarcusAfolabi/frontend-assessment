@@ -63,5 +63,3 @@ The application is designed with a "Mobile-First" approach.
 * `style.css` - Custom styling and responsive design rules.
 * `script.js` - Toggle logic for membership cards.
 
---- 
-
