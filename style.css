@@ -1,0 +1,139 @@
+/* Apply Inter Font Globally */
+body {
+  background-color: #f8f9fa;
+  font-family: "Inter", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.main-wrapper {
+  width: 100%;  
+  max-width: 450px;
+  background: #efeff4;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid #c59d33;
+  margin: 10px auto;
+}
+
+/* Profile Header Section */
+.profile-header {
+  background-color: #333;
+  border-radius: 14px;
+}
+.profile-border-box {
+  border: 1px solid #c59d33;
+  border-radius: 12px;
+}
+.avatar-large {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  object-fit: cover;
+}
+
+/* Stats Grid Cards */
+.stat-card {
+  border-radius: 10px;
+  height: 115px;
+  border: none;
+}
+.avatar-sm {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.small-text {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #333;
+}
+.stat-number {
+  font-size: 1.8rem;
+  font-weight: 800;
+  text-align: center;
+  margin-top: 5px;
+  color: #111;
+}
+
+.pink-card {
+  background-color: #f9cbd3;
+}
+.lime-card {
+  background-color: #d8e9b0;
+}
+.yellow-card {
+  background-color: #f7e4a6;
+}
+.peach-card {
+  background-color: #f9cbd3;
+}
+
+/* Membership Sections */
+.dark-box {
+  background-color: #3d3d3d;
+  border-radius: 10px;
+}
+.gold-text {
+  color: #c59d33;
+  font-weight: 700;
+}
+.membership-card {
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.foundation-bg {
+  background-color: #c59d33;
+  font-weight: 700;
+}
+.economy-bg {
+  background-color: #7d8ea1;
+  font-weight: 700;
+}
+.membership-body {
+  background-color: #3d3d3d;
+}
+
+.gold-pill {
+  background-color: #c59d33;
+  color: white;
+  border-radius: 10px;
+  font-size: 0.68rem;
+  margin: 0 10px;
+  font-weight: 600;
+}
+.footer-bar {
+  background-color: #c59d33;
+  font-size: 0.65rem;
+  font-weight: 400;
+  border-bottom-right-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+
+/* WhatsApp Positioning */
+.whatsapp-float {
+  position: absolute;
+  bottom: 18px;  
+  right: 15px;
+  z-index: 100;
+}
+
+/* Responsive adjustments for very small phones */
+@media (max-width: 360px) {
+  .stat-number {
+    font-size: 1.4rem;
+  }
+  .small-text {
+    font-size: 0.65rem;
+  }
+  .avatar-large {
+    width: 60px;
+    height: 60px;
+  }
+}
